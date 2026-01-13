@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Mercan Kuyumculuk Güncel Fiyat Listesi</title>
+
+<style>
+body{
+    background:#000;
+    color:#ffd700;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+}
+.container{
+    max-width:600px;
+    margin:40px auto;
+    text-align:center;
+}
+h1{
+    margin-bottom:30px;
+    font-size:28px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:20px;
+}
+th, td{
+    padding:12px;
+    border-bottom:1px solid #444;
+}
+th{
+    color:#fff;
+}
+tr:last-child td{
+    border-bottom:none;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h1>Mercan Kuyumculuk<br>Güncel Fiyat Listesi</h1>
+
+    <table>
+        <tr>
+            <th>ÜRÜN</th>
+            <th>ALIŞ</th>
+            <th>SATIŞ</th>
+        </tr>
+
+        <tr><td>Has Altın</td><td id="has_alis">-</td><td id="has_satis">-</td></tr>
+        <tr><td>Çeyrek Altın</td><td id="ceyrek_alis">-</td><td id="ceyrek_satis">-</td></tr>
+        <tr><td>Yarım Altın</td><td id="yarim_alis">-</td><td id="yarim_satis">-</td></tr>
+        <tr><td>Cumhuriyet</td><td id="cum_alis">-</td><td id="cum_satis">-</td></tr>
+        <tr><td>Gram Altın</td><td id="gram_alis">-</td><td id="gram_satis">-</td></tr>
+        <tr><td>Bilezik</td><td id="bilezik_alis">-</td><td id="bilezik_satis">-</td></tr>
+        <tr><td>Dolar ($)</td><td id="dolar_alis">-</td><td id="dolar_satis">-</td></tr>
+        <tr><td>Euro (€)</td><td id="euro_alis">-</td><td id="euro_satis">-</td></tr>
+    </table>
+</div>
+</body>
+</html>
